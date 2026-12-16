@@ -21,3 +21,4 @@ To open the notebook, also run `pip install notebook`.
 ## Deploy
 
 On Streamlit Community Cloud, connect this repository and choose `app.py` as the main file.
+<img width="1001" height="812" alt="image" src="https://github.com/user-attachments/assets/8f6bcc66-8e2b-4e35-9ab2-6dd40f18c55c" />
